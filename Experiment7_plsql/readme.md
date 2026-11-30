@@ -65,7 +65,8 @@ b = 80
 
 **Output:**
 
-Greater number is: 80
+<img width="428" height="165" alt="image" src="https://github.com/user-attachments/assets/1d469ad5-7ebb-486d-a7df-7e3cdecc9bf9" />
+
 
 ---
 
@@ -104,7 +105,8 @@ n = 10
 
 **Output:**
 
-Sum is: 55
+<img width="455" height="145" alt="image" src="https://github.com/user-attachments/assets/8ddc506c-e3b0-47a6-a71e-7d4996a59028" />
+
 
 ---
 
@@ -150,11 +152,12 @@ END;
 
 **Sample Input:**
 
-n = 7
+n = 8
 
 **Output:**
 
-0, 1, 1, 2, 3, 5, 8
+<img width="420" height="147" alt="image" src="https://github.com/user-attachments/assets/aa4ea35c-491c-4c6e-ae58-8fff4594ed62" />
+
 
 ---
 
@@ -190,11 +193,12 @@ END;
 
 **Sample Input:**
 
-n = 1535
+n = 1555
 
 **Output:**
 
-Reversed number is: 5351
+<img width="357" height="140" alt="image" src="https://github.com/user-attachments/assets/79cf259c-11c3-483d-b2b4-8ba85387147b" />
+
 
 ---
 
@@ -231,12 +235,13 @@ END;
 **Sample Input:**
 
 a = 10
-b = 9
-c = 15
+b = 15
+c = 20
 
 **Output:**
 
-Largest number is: 15
+<img width="407" height="140" alt="image" src="https://github.com/user-attachments/assets/c9613f0c-9c87-431f-9887-839b0c46f366" />
+
 
 ---
 
