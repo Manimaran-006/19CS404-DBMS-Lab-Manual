@@ -289,7 +289,7 @@ ORDER BY CategoryName;
 <img width="700" height="500" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/e1fe7ada-bdf4-495f-bdb3-0a87c28f6ace" />
 
 
-<img width="997" height="83" alt="image" src="https://github.com/user-attachments/assets/ca58e372-e8d1-4454-b410-95a6a515e68c" />
+
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
