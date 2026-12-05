@@ -38,123 +38,187 @@ DROP VIEW view_name;
 
 **Question 1**
 --
--- Paste Question 1 here
+<img width="893" height="496" alt="image" src="https://github.com/user-attachments/assets/50bda93e-69d4-4d7e-b515-c6650fad26c8" />
+
 
 ```sql
--- Paste your SQL code below for Question 1
+SELECT s.salesman_id, s.name
+FROM salesman s
+JOIN customer c
+ON s.salesman_id = c.salesman_id
+GROUP BY s.salesman_id, s.name
+HAVING COUNT(c.customer_id) > 1;
 ```
 
 **Output:**
 
-![Output1](output.png)
+<img width="401" height="310" alt="image" src="https://github.com/user-attachments/assets/deb29dd2-147b-43cf-a97b-2298d4bc404c" />
+
 
 **Question 2**
 ---
--- Paste Question 2 here
+<img width="1110" height="392" alt="image" src="https://github.com/user-attachments/assets/09287e0b-43a0-4bea-bef3-76a44f117163" />
+
 
 ```sql
--- Paste your SQL code below for Question 2
+SELECT ord_no, purch_amt, ord_date, customer_id, salesman_id
+FROM orders
+WHERE purch_amt > (
+    SELECT AVG(purch_amt)
+    FROM orders
+    WHERE ord_date = '2012-10-10'
+);
 ```
 
 **Output:**
 
-![Output2](output.png)
+<img width="873" height="298" alt="image" src="https://github.com/user-attachments/assets/b3d9c089-187b-4f47-877d-2c2129b47745" />
+
 
 **Question 3**
 ---
--- Paste Question 3 here
+<img width="707" height="370" alt="image" src="https://github.com/user-attachments/assets/4611a36f-ef58-43d7-a45f-f078995505f6" />
+
 
 ```sql
--- Paste your SQL code below for Question 3
+SELECT id, name, city, email, phone
+FROM customer
+WHERE city <> (
+    SELECT city
+    FROM customer
+    ORDER BY id DESC
+    LIMIT 1
+);
 ```
 
 **Output:**
 
-![Output3](output.png)
+<img width="940" height="297" alt="image" src="https://github.com/user-attachments/assets/fd44ffa6-8d12-4581-886f-29196be138ea" />
+
 
 **Question 4**
 ---
--- Paste Question 4 here
+<img width="815" height="423" alt="image" src="https://github.com/user-attachments/assets/59ac0505-e968-429d-a9ee-4eb022db08f9" />
+
 
 ```sql
--- Paste your SQL code below for Question 4
+SELECT *
+FROM CUSTOMERS
+WHERE ADDRESS = 'Delhi'
+AND AGE < 30
+ORDER BY ID ASC;
 ```
 
 **Output:**
 
-![Output4](output.png)
+<img width="900" height="236" alt="image" src="https://github.com/user-attachments/assets/4d30a74f-4ded-48ab-9c22-0f532cc8197a" />
+
 
 **Question 5**
 ---
--- Paste Question 5 here
+<img width="1162" height="370" alt="image" src="https://github.com/user-attachments/assets/2f2377ce-8060-4955-981e-3d07ccdd7d24" />
+
 
 ```sql
--- Paste your SQL code below for Question 5
+SELECT ord_no, purch_amt, ord_date, customer_id, salesman_id
+FROM orders
+WHERE salesman_id IN (
+    SELECT salesman_id
+    FROM orders
+    WHERE customer_id = 3007
+);
 ```
 
 **Output:**
 
-![Output5](output.png)
+<img width="847" height="281" alt="image" src="https://github.com/user-attachments/assets/3f7feeef-4a75-4032-89b1-6238279b71e6" />
 
 **Question 6**
 ---
--- Paste Question 6 here
+<img width="775" height="455" alt="image" src="https://github.com/user-attachments/assets/c935b852-387a-4634-9359-d5a5d9b9ea99" />
+
 
 ```sql
--- Paste your SQL code below for Question 6
+SELECT commission
+FROM salesman
+WHERE salesman_id IN (
+    SELECT salesman_id
+    FROM customer
+    WHERE city = 'Paris'
+);
 ```
 
 **Output:**
 
-![Output6](output.png)
+<img width="266" height="215" alt="image" src="https://github.com/user-attachments/assets/37ebbe43-b1f9-4c55-b650-6634b35e1f37" />
+
 
 **Question 7**
 ---
--- Paste Question 7 here
+<img width="703" height="500" alt="image" src="https://github.com/user-attachments/assets/f9a540b4-6c4a-4628-84ac-aedb879fbdf9" />
+
 
 ```sql
--- Paste your SQL code below for Question 7
+SELECT *
+FROM customer
+WHERE customer_id = (
+    SELECT salesman_id - 2001
+    FROM salesman
+    WHERE name = 'Mc Lyon'
+);
 ```
 
 **Output:**
 
-![Output7](output.png)
+<img width="887" height="193" alt="image" src="https://github.com/user-attachments/assets/f78596c9-799f-423e-8535-19094e6d7860" />
+
 
 **Question 8**
 ---
--- Paste Question 8 here
+<img width="646" height="503" alt="image" src="https://github.com/user-attachments/assets/f59af644-0968-48c0-afa7-2a697f5d5566" />
+
 
 ```sql
--- Paste your SQL code below for Question 8
+SELECT *
+FROM CUSTOMERS
+WHERE AGE < 30;
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="865" height="368" alt="image" src="https://github.com/user-attachments/assets/73a70e3a-30cb-4fdd-84f5-c219cf1abaef" />
+
 
 **Question 9**
 ---
--- Paste Question 9 here
+<img width="673" height="410" alt="image" src="https://github.com/user-attachments/assets/6b1a99a7-6549-401d-b16c-f1bc30bb2301" />
+
 
 ```sql
--- Paste your SQL code below for Question 9
+SELECT *
+FROM CUSTOMERS
+WHERE ADDRESS = 'Delhi';
 ```
 
 **Output:**
+<img width="825" height="215" alt="image" src="https://github.com/user-attachments/assets/d1f68620-16cb-4035-b126-667f3adc09ee" />
 
-![Output9](output.png)
 
 **Question 10**
 ---
--- Paste Question 10 here
+<img width="688" height="412" alt="image" src="https://github.com/user-attachments/assets/0edc91b2-cade-4475-b526-3354f227ea28" />
+
 
 ```sql
--- Paste your SQL code below for Question 10
+SELECT *
+FROM CUSTOMERS
+WHERE SALARY = 1500;
 ```
 
 **Output:**
 
-![Output10](output.png)
+<img width="842" height="212" alt="image" src="https://github.com/user-attachments/assets/5cea5621-c0e7-4ebf-8d41-2d241a9a65d8" />
+
 
 
 ## RESULT
